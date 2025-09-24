@@ -1,0 +1,70 @@
+<html lang="PL">
+    <head>
+        <meta charset="utf-8">
+        <title>horrory</title>
+        <Style>
+            li {
+                float: left;
+                margin: 20px;
+            }
+            div {
+                background-color: lightgray;
+                border-radius: 20px;
+                padding: 15px;
+                box-shadow: 20px 20px 30px;
+                margin-inline: 100px;
+                text-align: center;
+                float:left
+            }
+            img {
+                 height: 250px;
+                width: 150px;
+                border-radius: 10px;
+            }
+            h1 {
+                float: left
+            }
+            .parent {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(2, 1fr);
+                grid-column-gap: 0px;
+                grid-row-gap: 0px;
+                height: 300px;
+                }
+
+            .div3 { grid-area: 1 / 2 / 2 / 3; }
+            .div4 { grid-area: 2 / 2 / 3 / 3; }
+            a {
+                background-color: sienna;
+                text-decoration: none;
+                font-weight: bold;
+                color: white;
+                padding:10px;
+                margin:20px;
+                }
+            a:hover {
+                text-decoration: underline;
+            }
+        </Style>
+    </head>
+        <body>
+            <a  href="index.html">Powrót</a>
+            <br>
+            <h1>Filmy typu horror</h1> 
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Scream_%281996_film%29_poster.jpg/250px-Scream_%281996_film%29_poster.jpg">
+            <ul>
+                <li>Alien</li>
+                <li>The Thing</li>
+            </ul>
+            <div class="parent">
+                <div class="div1">
+                    <img src="https://static.wikia.nocookie.net/alienanthology/images/e/e2/Alien_-_HD_poster.jpg/revision/latest/thumbnail/width/360/height/450?cb=20240826180931">
+                 </div>
+                <div class="div2"> 
+                    <img src="https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2023/07/20113642/tzGY49kseSE9QAKk47uuDGwnSCu.jpg">
+                </div>
+
+</div>
+</body>
+</html>
